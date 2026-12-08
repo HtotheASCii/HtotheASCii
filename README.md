@@ -18,7 +18,7 @@ Ich verbinde IT-Infrastruktur, Projektarbeit und Coding: von der Idee über den 
 
 ### 📌 Öffentliche Projekte
 - [HASCii](https://github.com/HtotheASCii/HASCii): Repo zu [hascii.de](https://hascii.de)
-- [timers](https://github.com/HtotheASCii/timers): just a bunch of timers
+- [timers](https://github.com/HtotheASCii/timers): just a bunch of timers · 🚧 aktuell in Arbeit
 - [AFforAll](https://github.com/HtotheASCii/AFforAll)
 
 ---
